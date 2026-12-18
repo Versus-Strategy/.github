@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/291469713?v=4" alt="Versus Strategy" width="120" />
-
-# Versus Strategy
-
-### Webs a medida para negocios locales, enseñadas antes de pagar
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/banner.svg" alt="Versus Strategy — Webs a medida para negocios locales, enseñadas antes de pagar" width="100%" />
 
 [![Web](https://img.shields.io/badge/versusstrategy.com-1e40af?style=for-the-badge&logo=googlechrome&logoColor=white)](https://versusstrategy.com/)
 [![Contacto](https://img.shields.io/badge/Ver_mi_vista_previa-ffffff?style=for-the-badge&logo=googlemeet&logoColor=1e40af)](https://versusstrategy.com/#contacto)
+
+![Vista previa en 15 minutos](https://img.shields.io/badge/Vista_previa-15_minutos-2563eb?style=flat-square)
+![Publicada en unas 48 horas](https://img.shields.io/badge/Publicada-en_unas_48_horas-1e40af?style=flat-square)
+![997 € + impuestos](https://img.shields.io/badge/Web-997_%E2%82%AC_%2B_impuestos-172554?style=flat-square)
 
 </div>
 
@@ -64,12 +64,6 @@ Somos una empresa española que diseña webs y sistemas con inteligencia artific
 
 Usamos la IA para trabajar rápido y personas para que el resultado tenga sentido para tu negocio. Por eso podemos enseñarte tu web antes de que pagues nada.
 
-## Proyectos públicos en GitHub
-
-- [versus-brand-assets](https://github.com/Versus-Strategy/versus-brand-assets) — Recursos de marca de Versus.
-- [vcoo-dashboard](https://github.com/Versus-Strategy/vcoo-dashboard) — Panel de control de Versus.
-- [vcoo-onboarding](https://github.com/Versus-Strategy/vcoo-onboarding) — Proceso de alta y puesta en marcha.
-
 ---
 
 <div align="center">
@@ -79,5 +73,7 @@ Usamos la IA para trabajar rápido y personas para que el resultado tenga sentid
 Cuéntanos qué negocio tienes y te enseñamos una vista previa en 15 minutos, sin compromiso.
 
 [**Pedir mi vista previa**](https://versusstrategy.com/#contacto)
+
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/footer.svg" alt="" width="100%" />
 
 </div>
