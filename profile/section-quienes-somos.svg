@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-label="Quiénes somos">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#172554"/><stop offset="0.55" stop-color="#1e40af"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <rect width="1200" height="76" rx="14" fill="url(#bg)"/>
+  <circle cx="1120" cy="-28" r="86" fill="#3b82f6" opacity="0.35"/>
+  <circle cx="1035" cy="92" r="64" fill="#60a5fa" opacity="0.22"/>
+  <path d="M0 62 C 240 46, 420 74, 660 62 S 1040 46, 1200 62 L1200 76 L0 76 Z" fill="#ffffff" opacity="0.10"/>
+  <rect x="28" y="18" width="52" height="40" rx="12" fill="#ffffff"/>
+  <text x="54" y="46" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#1e40af">06</text>
+  <text x="102" y="49" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Quiénes somos</text>
+  <rect x="103" y="58" width="64" height="4" rx="2" fill="#93c5fd"/>
+</svg>

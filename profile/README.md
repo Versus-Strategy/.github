@@ -13,7 +13,7 @@
 
 ---
 
-## Qué hacemos
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/section-que-hacemos.svg" alt="Qué hacemos" width="100%" />
 
 Diseñamos **webs a medida para negocios locales**: con tu nombre, tus servicios y tus reseñas, pensadas para el móvil y con un botón para que te llamen, te escriban o reserven.
 
@@ -29,19 +29,19 @@ Cada web incluye:
 
 > Los ejemplos de la web son negocios ficticios creados para enseñar lo que se puede hacer. Tu web se diseña desde cero para el tuyo.
 
-## Cómo trabajamos
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/section-como-trabajamos.svg" alt="Cómo trabajamos" width="100%" />
 
 1. **Miramos tu negocio.** Revisamos tu ficha de Google, tus reseñas, tus servicios y lo que ya tienes en internet.
 2. **Te enseñamos tu web.** En una videollamada de **15 minutos** ves tu web ya hecha, con tu nombre y tus datos, antes de pagar nada y sin compromiso.
 3. **La publicamos.** Si te gusta, confirmas tus datos y en unas **48 horas** está en línea. Nosotros nos ocupamos de todo lo técnico.
 
-## Para quién
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/section-para-quien.svg" alt="Para quién" width="100%" />
 
 Para **pequeños negocios locales** que viven de que les encuentren, les llamen o les reserven: peluquerías y centros de estética, clínicas y consultas, talleres, hostelería, comercio de barrio y servicios profesionales, entre otros.
 
 Si ya tienes web pero no se ve bien en el móvil o no te trae clientes, ponemos las dos lado a lado y decides tú. Las tiendas online y las webs en varios idiomas se hacen como proyecto aparte.
 
-## Después de publicar
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/section-despues-de-publicar.svg" alt="Después de publicar" width="100%" />
 
 Tú atiendes a tus clientes; la web es cosa nuestra:
 
@@ -51,14 +51,14 @@ Tú atiendes a tus clientes; la web es cosa nuestra:
 - Copias de seguridad.
 - Una persona a la que escribir cuando lo necesites.
 
-## Precio
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/section-precio.svg" alt="Precio" width="100%" />
 
 - **997 € + impuestos** por la web, pagados en dos mitades: la primera al decir que sí y la segunda cuando está publicada.
 - **49 €/mes + impuestos** de mantenimiento, con alojamiento, seguridad y cambios incluidos.
 
 Condiciones completas en [versusstrategy.com](https://versusstrategy.com/).
 
-## Quiénes somos
+<img src="https://raw.githubusercontent.com/Versus-Strategy/.github/main/profile/section-quienes-somos.svg" alt="Quiénes somos" width="100%" />
 
 Somos una empresa española que diseña webs y sistemas con inteligencia artificial para pequeños negocios. La fundó **Sofía Vallejo** y hoy somos un equipo: las personas que hablan contigo, las que preparan tu web y las que la cuidan después de publicarla.
 
