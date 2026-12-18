@@ -4,9 +4,10 @@
 
 # Versus Strategy
 
-**Webs y sistemas con IA para negocios locales**
+### Webs a medida para negocios locales, enseñadas antes de pagar
 
-Donostia / San Sebastián
+[![Web](https://img.shields.io/badge/versusstrategy.com-1e40af?style=for-the-badge&logo=googlechrome&logoColor=white)](https://versusstrategy.com/)
+[![Contacto](https://img.shields.io/badge/Ver_mi_vista_previa-ffffff?style=for-the-badge&logo=googlemeet&logoColor=1e40af)](https://versusstrategy.com/#contacto)
 
 </div>
 
@@ -14,26 +15,56 @@ Donostia / San Sebastián
 
 ## Qué hacemos
 
-En Versus Strategy ayudamos a negocios locales a crecer con tecnología útil y bien hecha:
+Diseñamos **webs a medida para negocios locales**: con tu nombre, tus servicios y tus reseñas, pensadas para el móvil y con un botón para que te llamen, te escriban o reserven.
 
-- **Webs profesionales** que convierten visitas en clientes.
-- **Sistemas con IA** para automatizar tareas, atender mejor y ahorrar tiempo.
-- **Estrategia digital** con criterio: qué construir, en qué orden y para qué.
+Cada web incluye:
 
-Trabajamos cerca del negocio, con soluciones prácticas y sin humo: cada proyecto tiene que servir para vender más, trabajar mejor o ambas cosas.
+- **Diseño a medida**, desde cero, con tus colores, tus fotos y tu forma de hablar.
+- **Pensada para el móvil**, que es donde te van a ver tus clientes.
+- **Tus reseñas de Google**, a la vista desde el primer momento.
+- **Llamar, WhatsApp o reservar** en un toque; si ya usas un sistema de reservas, el botón lleva a él.
+- **Mapa, horario y contacto**, sin que haya que buscarlos.
+- **Lista para Google**, con textos y estructura para que entienda qué haces y dónde.
+- **Páginas legales** en orden: aviso legal, privacidad y cookies.
+
+> Los ejemplos de la web son negocios ficticios creados para enseñar lo que se puede hacer. Tu web se diseña desde cero para el tuyo.
 
 ## Cómo trabajamos
 
-- **Cercanía:** trato directo y conocimiento del tejido local.
-- **Producto:** diseño y desarrollo pensados para el uso real, no para la foto.
-- **Automatización:** IA aplicada donde aporta valor medible.
-- **Mejora continua:** medir, ajustar y seguir creciendo.
+1. **Miramos tu negocio.** Revisamos tu ficha de Google, tus reseñas, tus servicios y lo que ya tienes en internet.
+2. **Te enseñamos tu web.** En una videollamada de **15 minutos** ves tu web ya hecha, con tu nombre y tus datos, antes de pagar nada y sin compromiso.
+3. **La publicamos.** Si te gusta, confirmas tus datos y en unas **48 horas** está en línea. Nosotros nos ocupamos de todo lo técnico.
 
-## Stack
+## Para quién
 
-TypeScript · React / Next.js · Python · FastAPI · APIs e integraciones · Agentes y automatización con IA · Vercel y servicios cloud
+Para **pequeños negocios locales** que viven de que les encuentren, les llamen o les reserven: peluquerías y centros de estética, clínicas y consultas, talleres, hostelería, comercio de barrio y servicios profesionales, entre otros.
 
-## Proyectos públicos
+Si ya tienes web pero no se ve bien en el móvil o no te trae clientes, ponemos las dos lado a lado y decides tú. Las tiendas online y las webs en varios idiomas se hacen como proyecto aparte.
+
+## Después de publicar
+
+Tú atiendes a tus clientes; la web es cosa nuestra:
+
+- Alojamiento y certificado de seguridad.
+- Vigilancia para que esté siempre en línea.
+- Hasta **30 minutos de cambios al mes**.
+- Copias de seguridad.
+- Una persona a la que escribir cuando lo necesites.
+
+## Precio
+
+- **997 € + impuestos** por la web, pagados en dos mitades: la primera al decir que sí y la segunda cuando está publicada.
+- **49 €/mes + impuestos** de mantenimiento, con alojamiento, seguridad y cambios incluidos.
+
+Condiciones completas en [versusstrategy.com](https://versusstrategy.com/).
+
+## Quiénes somos
+
+Somos una empresa española que diseña webs y sistemas con inteligencia artificial para pequeños negocios. La fundó **Sofía Vallejo** y hoy somos un equipo: las personas que hablan contigo, las que preparan tu web y las que la cuidan después de publicarla.
+
+Usamos la IA para trabajar rápido y personas para que el resultado tenga sentido para tu negocio. Por eso podemos enseñarte tu web antes de que pagues nada.
+
+## Proyectos públicos en GitHub
 
 - [versus-brand-assets](https://github.com/Versus-Strategy/versus-brand-assets) — Recursos de marca de Versus.
 - [vcoo-dashboard](https://github.com/Versus-Strategy/vcoo-dashboard) — Panel de control de Versus.
@@ -43,6 +74,10 @@ TypeScript · React / Next.js · Python · FastAPI · APIs e integraciones · Ag
 
 <div align="center">
 
-**Versus Strategy** · Donostia / San Sebastián
+**¿Vemos cómo quedaría la tuya?**
+
+Cuéntanos qué negocio tienes y te enseñamos una vista previa en 15 minutos, sin compromiso.
+
+[**Pedir mi vista previa**](https://versusstrategy.com/#contacto)
 
 </div>
